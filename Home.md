@@ -1,7 +1,7 @@
 #### **Project Concept**  
 This section defines the basic idea of your game, including its name, genre, and overall goals. Think about what makes your game unique and what players will focus on.  
 
-**Game Title**: _______  
+**Game Title**: TBD Miner 
 **Genre**: _______ (e.g., Casual, Puzzle, Platformer)  
 **Core Objective**: _______ (e.g., Solve puzzles, defeat enemies, complete tasks)  
 **Theme/Goal**: _______ (e.g., Environmental awareness, survival, exploration)  
