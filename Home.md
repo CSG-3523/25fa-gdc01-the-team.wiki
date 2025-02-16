@@ -2,7 +2,7 @@
 This section defines the basic idea of your game, including its name, genre, and overall goals. Think about what makes your game unique and what players will focus on.  
 
 **Game Title**: TBD Miner 
-**Genre**: _______ (e.g., Casual, Puzzle, Platformer)  
+**Genre**: Survival
 **Core Objective**: _______ (e.g., Solve puzzles, defeat enemies, complete tasks)  
 **Theme/Goal**: _______ (e.g., Environmental awareness, survival, exploration)  
 **Main Gameplay Focus**: _______ (e.g., Exploration, combat, puzzle-solving)
@@ -12,8 +12,8 @@ This section defines the basic idea of your game, including its name, genre, and
 This section describes how the player controls the game and interacts with the world. Consider the controls, perspective, and key actions that drive the gameplay.  
 In this game, you control a **[character or role]**.  
 - **Controller Type**: _______ (e.g., keyboard, mouse, gamepad, touchscreen)  
-- **Perspective**: _______ (e.g., first-person, third-person, side-scroller, isometric, top-down)  
-- **Basic Actions**: _______ (e.g., walk, jump, pick up objects, interact with the environment)  
+- **Perspective**: Top-down
+- **Basic Actions**: Move spaceship, fire mining laser, open crafting menu/craft, view solar system map
 - **Special Interactions**: _______ (e.g., use items, open doors, talk to NPCs)
 ---
 #### **2. Game Mechanics**  
