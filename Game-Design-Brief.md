@@ -1,4 +1,8 @@
 #### **1. Project Overview** 
+- Title: TBD Miner
+- Genre: Survival Crafting
+- Platform: PC/Web
+- Target Audience: Players who enjoy survival and crafting mechanics with a relaxed pace, aged 99+
 
 ---
 #### **2. Game Concept** 
