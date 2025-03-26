@@ -6,14 +6,15 @@
 
 ---
 #### **2. Game Concept** 
-
-
+In TBD Miner, the player is stranded in a distant solar system with a damaged spacecraft and must find a way to escape. While exploring the solar system, the player must collect different resources in order to repair, refuel, and upgrade their spacecraft and ultimately find a way to escape.
 
 ---
 #### **3. X-Statement** 
+Trapped in a distant solar system with no way to escape! 
 
 ---
 #### **4. Game Premise** 
+
 
 ---
 #### **5. Game Level Requirements** 
