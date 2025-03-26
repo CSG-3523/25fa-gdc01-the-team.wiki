@@ -9,12 +9,11 @@
 
 - Survival/crater where the player controls a spaceship to traverse the solar system and collect resources.
 
-- Game Designer: Shane
-- Level Designer: Jayden
-- Lead Programmer: Garrick
-- Artist: Logan and Jayden
+- Game Designer: Shane (Mechanics and Crafting)
+- Level Designer: Jayden (Greyboxing and level programming)
+- Lead Programmer: Garrick (Movement and coherence) 
+- Artist: Logan and Jayden 
 - QA: All
-
 
 ---
 #### **3. Project Objectives** 
@@ -65,3 +64,75 @@
 
 ---
 #### **10. Success Criteria** 
+
+
+Overview:
+For this assignment, your team will expand the concept document by developing a project charter, which formalizes the approved project's scope, team structure, objectives, risks, and constraints. The project charter is essential to the overall game pitch, providing a prospective on the scope, deliverables, and risks involved in the project.
+
+
+
+Assignment Requirements:
+The Project Charter should include the following:
+
+
+
+1. Project Details 
+
+Project Name
+Project Owner (who is responsible for decision-making)
+Start Date & Estimated Completion Date
+
+
+2. Project Overview 
+
+Purpose: A clear and concise description of the game, including its genre, core mechanics, and target audience. A brief explanation of what makes the project unique or valuable.
+Team Members & Responsibilities
+Identify at least five key roles (e.g., Lead Designer, Lead Programmer, Lead Artist, QA Manager, Marketing Lead).
+Provide a brief description of each role’s responsibilities.
+
+3. Project Objectives
+
+Define at least five clear and measurable objectives for the project.
+Ensure objectives cover different aspects of development, such as mechanics, AI, balance, UI, and performance optimization.
+
+
+4. Project Deliverables
+
+List major deliverables, such as prototypes, assets, documentation, and final builds.
+Briefly describe the purpose of each deliverable.
+
+
+5. Project Milestones and Timeline
+
+Identify key development milestones and their expected completion dates.
+Milestones should align with project objectives and development phases.
+Final build should be week 16 
+
+
+6. Project Scope
+
+Clearly define what features and elements will be included in the project.
+Specify at least one major feature or aspect that is out of scope.
+
+
+7. Stakeholders
+
+Identify key internal stakeholders (e.g., project team members, management).
+Identify key external stakeholders (e.g., players, publishers, external contractors).
+
+
+8. Budget Estimate 
+
+Provide a rough budget breakdown, including costs for development, software, marketing, and any additional expenses.
+Ensure the budget is reasonable and justified based on project needs.
+
+
+9. Risk Management
+
+Identify at least three potential risks that could impact the project.
+Provide mitigation strategies for each identified risk.
+
+
+10. Success Criteria
+
+Define at least three criteria that will determine whether the project is successful (e.g., meeting objectives, player feedback, budget adherence).
