@@ -5,7 +5,7 @@
 - Week 9 - 16 
 
 ---
-2. Project Overview
+#### **2. Project Overview** 
 
 - Survival/crater where the player controls a spaceship to traverse the solar system and collect resources.
 
