@@ -53,4 +53,13 @@
 - Basic HUD/UI
 
 ---
-7.
+#### **7. Stakeholders** 
+
+---
+#### **8. Budget Estimate** 
+
+---
+#### **9. Risk Management** 
+
+---
+#### **10. Success Criteria** 
