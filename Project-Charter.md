@@ -67,6 +67,7 @@
 ---
 #### **8. Budget Estimate** 
 
+![Screenshot_2025-03-25_195948](https://github.com/user-attachments/assets/e36b9db0-0726-41ce-afda-68527698f688)
 
 ---
 #### **9. Risk Management** 
