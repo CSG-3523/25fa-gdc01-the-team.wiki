@@ -77,7 +77,9 @@
 
 ---
 #### **10. Success Criteria** 
-
+ - Player Feedback: Positive player feedback from beta testing, with a focus on gameplay enjoyment, immersion, and difficulty balance.
+ - Complete the game: have all core mechanics, systems, and key visual details.
+ - Have it done on time: Have this game completed in time of the expected launch date.
 
 
 Overview:
