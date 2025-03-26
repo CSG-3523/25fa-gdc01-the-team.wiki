@@ -81,6 +81,7 @@
  - Complete the game: have all core mechanics, systems, and key visual details.
  - Have it done on time: Have this game completed in time of the expected launch date.
 
+---
 
 
 
