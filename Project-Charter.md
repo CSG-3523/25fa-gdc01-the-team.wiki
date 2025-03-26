@@ -1,7 +1,7 @@
 #### **1. Project Details** 
 
 - Name: TBD Miner
-- Project Lead: 😍 Shane
+- Project Lead: Shane 😍
 - Week 9 - 16 
 
 ---
