@@ -1,4 +1,4 @@
-1. Project Details
+#### **1. Project Details** 
 
 - Name: TBD Miner
 - Project Lead: 😍 Shane
