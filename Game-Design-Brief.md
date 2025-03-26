@@ -1,17 +1,25 @@
-#### **1. Project Details** 
+#### **1. Project Overview** 
 
-#### **1. Project Details** 
+---
+#### **2. Game Concept** 
 
-#### **1. Project Details** 
+---
+#### **3. X-Statement** 
 
-#### **1. Project Details** 
+---
+#### **4. Game Premise** 
 
-#### **1. Project Details** 
+---
+#### **5. Game Level Requirements** 
 
-#### **1. Project Details** 
+---
+#### **6. Game Objects** 
 
-#### **1. Project Details** 
+---
+#### **7. Game Controls** 
 
-#### **1. Project Details** 
+---
+#### **8. Game Flow and Mechanics** 
 
-#### **1. Project Details** 
+---
+#### **9. Game End Conditions** 
