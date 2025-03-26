@@ -9,10 +9,12 @@
 
 - Survival/crater where the player controls a spaceship to traverse the solar system and collect resources.
 
-- PM: Shane
-- QA Manager: Garrick
-- Art Lead: Logan
-- Art and Level Designer: Jayden
+- Game Designer: Shane
+- Level Designer: Jayden
+- Lead Programmer: Garrick
+- Artist: Logan and Jayden
+- QA: All
+
 
 ---
 #### **3. Project Objectives** 
