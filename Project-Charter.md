@@ -71,6 +71,9 @@
 ---
 #### **9. Risk Management** 
 
+- Delays in Asset Creation: Regular check-ins and milestone reviews to ensure timely asset production. Consider hiring additional freelance artists if necessary.
+- Technical Challenges: Group reviews and meetings.
+- Balance Issues in Gameplay: Iterative testing and finding testers to get feedback.
 
 ---
 #### **10. Success Criteria** 
