@@ -82,6 +82,17 @@
  - Have it done on time: Have this game completed in time of the expected launch date.
 
 
+
+
+
+
+
+
+
+
+
+
+
 Overview:
 For this assignment, your team will expand the concept document by developing a project charter, which formalizes the approved project's scope, team structure, objectives, risks, and constraints. The project charter is essential to the overall game pitch, providing a prospective on the scope, deliverables, and risks involved in the project.
 
