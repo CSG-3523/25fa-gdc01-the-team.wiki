@@ -15,7 +15,7 @@
 - Art and Level Designer: Jayden
 
 ---
-3. Project Objectives
+#### **3. Project Objectives** 
 
 1. Create a player-controlled ship with movement controls
 2. Create an inventory management and crafting system
@@ -24,7 +24,7 @@
 5. Create simple 3D assets
 
 ---
-4. Deliverables
+#### **4. Deliverables** 
 
 - GDD
 - Simple prototype of player controller
@@ -34,7 +34,7 @@
 - Final Game
 
 ---
-5. Milestones/Timeline
+#### **5. Milestones/Timeline** 
 
 - Week 9: GDD
 - Week 10: Player controller, mining controller
@@ -44,7 +44,7 @@
 - Week 16: Final Build
 
 ---
-6. Project Scope
+#### **6. Project Scope** 
 
 - Player controller
 - A few types of resources
