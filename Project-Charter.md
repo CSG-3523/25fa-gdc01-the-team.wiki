@@ -57,9 +57,9 @@
 #### **7. Stakeholders** 
 
 - Lead Designer: Oversees project progress, timelines, overall game design, mechanics, systems, player experience, and resource allocation.
-- Artist: 
+- Artist: Directs the visual design of the game, including environment art, wildlife models, and UI elements.
 - Lead Programmer: Ensures the technical development of game systems and integration of core features.
-- QA testers: 
+- QA testers: Manages the testing process, ensuring game stability and quality.
 
 ---
 #### **8. Budget Estimate** 
