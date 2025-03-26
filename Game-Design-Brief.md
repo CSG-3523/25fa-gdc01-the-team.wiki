@@ -10,23 +10,39 @@ In TBD Miner, the player is stranded in a distant solar system with a damaged sp
 
 ---
 #### **3. X-Statement** 
-Trapped in a distant solar system with no way to escape! 
-
+Forge your ship. Craft your journey. Rule the stars or be lost among them.
 ---
 #### **4. Game Premise** 
-
+The player pilots a broken-down spaceship in a far away solar system. The player must keep their ever-decreasing fuel level high enough to keep their spaceship operational, as well as collecting resources from asteroids to craft the parts needed to escape. This game offers a fast-paced crafting and survival experience.
 
 ---
 #### **5. Game Level Requirements** 
+- Controllable spaceship/player equipped with mining laser
+- Asteroids that contribute to the player's resources
+- Navigable solar system/space area
+- Space Hub to craft items
 
 ---
 #### **6. Game Objects** 
+- Player spaceship
+- Resource asteroids
+- Space station/Hub
 
 ---
 #### **7. Game Controls** 
+- Movement: WASD for movement
+- Mouse input: Fire the laser to the cursor position on click
+- Map: Press 'M' to open a solar system map and view locations and types of resources
+- Pause: 'ESC' to view the pause menu
 
 ---
 #### **8. Game Flow and Mechanics** 
+1. Start screen:
+- Game title and background image
+- Button option: Play, Quit
+
+2. Main Gameplay:
+- 
 
 ---
 #### **9. Game End Conditions** 
