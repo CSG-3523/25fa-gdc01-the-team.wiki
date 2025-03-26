@@ -50,7 +50,7 @@
 - Player controller
 - A few types of resources
 - Crafting system
-- Minning laser
+- Mining laser
 - Basic HUD/UI
 
 ---
@@ -61,14 +61,20 @@
 - Lead Programmer: Ensures the technical development of game systems and integration of core features.
 - QA testers: Manages the testing process, ensuring game stability and quality.
 
+- Professor Akram: Final approval of authority
+- Players/Community: End-users who will provide feedback, bug reports, and reviews post-launch. 
+
 ---
 #### **8. Budget Estimate** 
+
 
 ---
 #### **9. Risk Management** 
 
+
 ---
 #### **10. Success Criteria** 
+
 
 
 Overview:
