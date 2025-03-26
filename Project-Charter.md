@@ -9,7 +9,7 @@
 
 - Survival/crater where the player controls a spaceship to traverse the solar system and collect resources.
 
-- Game Designer: Shane (Mechanics and Crafting)
+- Lead Designer: Shane (Mechanics and Crafting)
 - Level Designer: Jayden (Greyboxing and level programming)
 - Lead Programmer: Garrick (Movement and coherence) 
 - Artist: Logan and Jayden (Create and import assets to the project)
@@ -55,10 +55,11 @@
 
 ---
 #### **7. Stakeholders** 
-- Akram: 
-- 
-- 
-- 
+
+- Lead Designer: Oversees project progress, timelines, overall game design, mechanics, systems, player experience, and resource allocation.
+- Artist: 
+- Lead Programmer: Ensures the technical development of game systems and integration of core features.
+- QA testers: 
 
 ---
 #### **8. Budget Estimate** 
