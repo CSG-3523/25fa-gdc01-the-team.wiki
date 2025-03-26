@@ -4,6 +4,7 @@
 - Project Lead: 😍 Shane
 - Week 9 - 16 
 
+---
 2. Project Overview
 
 - Survival/crater where the player controls a spaceship to traverse the solar system and collect resources.
@@ -13,6 +14,7 @@
 - Art Lead: Logan
 - Art and Level Designer: Jayden
 
+---
 3. Project Objectives
 
 1. Create a player-controlled ship with movement controls
@@ -21,6 +23,7 @@
 4. Create a player HUD to view inventory and crafting tasks
 5. Create simple 3D assets
 
+---
 4. Deliverables
 
 - GDD
@@ -30,6 +33,7 @@
 - Beta Build
 - Final Game
 
+---
 5. Milestones/Timeline
 
 - Week 9: GDD
@@ -39,6 +43,7 @@
 - Week 13-15: Polish/stretch goals
 - Week 16: Final Build
 
+---
 6. Project Scope
 
 - Player controller
@@ -47,4 +52,5 @@
 - Minning laser
 - Basic HUD/UI
 
+---
 7.
