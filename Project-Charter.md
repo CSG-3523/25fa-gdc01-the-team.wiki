@@ -12,8 +12,8 @@
 - Game Designer: Shane (Mechanics and Crafting)
 - Level Designer: Jayden (Greyboxing and level programming)
 - Lead Programmer: Garrick (Movement and coherence) 
-- Artist: Logan and Jayden 
-- QA: All
+- Artist: Logan and Jayden (Create and import assets to the project)
+- QA: All (Test every current build and find any bugs and issues)
 
 ---
 #### **3. Project Objectives** 
@@ -55,6 +55,10 @@
 
 ---
 #### **7. Stakeholders** 
+- Akram: 
+- 
+- 
+- 
 
 ---
 #### **8. Budget Estimate** 
