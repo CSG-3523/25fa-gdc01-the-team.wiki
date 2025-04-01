@@ -1,6 +1,10 @@
 #### **Materials Table**  
 ![1](https://github.com/user-attachments/assets/29a30064-232d-43f0-aee3-74ce249069f9)
-
+ - Ice: 
+ - Carbon: 
+ - Metal: 
+ - Crystal: 
+ - Astatine: 
 ---
 
 #### **Consumables Table**  
