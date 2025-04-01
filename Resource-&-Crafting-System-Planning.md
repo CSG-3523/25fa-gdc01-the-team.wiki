@@ -9,7 +9,6 @@
 
 #### **Consumables Table**  
 ![1](https://github.com/user-attachments/assets/1c8d43da-1ac6-4505-ac71-62716fa2afec)
- - Fuel Unit: 
 ---
 
 #### **Crafting Recipes Table**  
