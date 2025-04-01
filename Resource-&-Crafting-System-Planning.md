@@ -1,8 +1,10 @@
 #### **Materials Table**  
+![1](https://github.com/user-attachments/assets/29a30064-232d-43f0-aee3-74ce249069f9)
 
 ---
 
 #### **Consumables Table**  
+![1](https://github.com/user-attachments/assets/1c8d43da-1ac6-4505-ac71-62716fa2afec)
 
 ---
 
