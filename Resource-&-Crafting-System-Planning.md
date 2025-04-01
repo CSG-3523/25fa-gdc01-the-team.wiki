@@ -21,16 +21,12 @@ Crafting fuel allows the player to traverse the region more effectively.
 
 Intermediate items produced from basic resources. Components crafted into additional components, or final items required to repair the warp gate.
 
-Consumables:
--Fuel
+Consumables: Fuel
 
-Upgrades:
--Laser
+Upgrades: Laser
 
-Components:
--Steel, Carbon Fiber, Low-Quality Metal, Module
+Components: Steel, Carbon Fiber, Low-Quality Metal, Module
 
-Repair Components:
--Warp Gate Frame, Reactor, Lighter
+Repair Components: Warp Gate Frame, Reactor, Lighter
 
 ---
