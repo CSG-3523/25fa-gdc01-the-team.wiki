@@ -14,5 +14,13 @@
 
 #### **Crafting Recipes Table**  
 ![1](https://github.com/user-attachments/assets/da80824a-982f-4d3c-b769-71bebdf4e9d0)
-
+ - Fuel Unit: 
+ - Steel: 
+ - Laser: 
+ - Carbon Fiber: 
+ - Low-Quality Metal: 
+ - Module: 
+ - Warp Gate Frame: 
+ - Warp Gate Reactor: 
+ - Warp Gate Lighter: 
 ---
