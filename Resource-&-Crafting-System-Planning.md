@@ -1,5 +1,5 @@
 #### **Materials Table**  
-![1](https://github.com/user-attachments/assets/29a30064-232d-43f0-aee3-74ce249069f9)
+
 
 | ID    | Name     | Description            | Rarity     | Stack Size   | Value   | Usable For   | Sprite           |
 | :---: | :----:   | :-----------:          | :------:   | :----------: | :-----: | :----------: | :------:         |
@@ -19,7 +19,7 @@
 ---
 
 #### **Consumables Table**  
-![1](https://github.com/user-attachments/assets/1c8d43da-1ac6-4505-ac71-62716fa2afec)
+
 
 | ID    | Name      | Description             | Effect        | Duration | Stack Size | Value | Sprite |
 | :---: | :---:     | :---:                   | :---:         | :---:    | :---:      | :---: | :---:  |
@@ -30,7 +30,7 @@ Crafting fuel allows the player to traverse the region more effectively.
 ---
 
 #### **Crafting Recipes Table**  
-![1](https://github.com/user-attachments/assets/da80824a-982f-4d3c-b769-71bebdf4e9d0)
+
 
 | Recipe ID | Crafted Item      | Required Materials                                       | Crafting Time | Craft Location |
 | :---:     | :---:             | :---:                                                    | :---:         | :---:          |
